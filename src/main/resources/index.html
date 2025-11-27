@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Boarding Pass</title>
+  <style>
+    body {
+      background: #f8fafc;
+      font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+      margin: 0;
+      padding: 40px 0;
+      color: #222;
+    }
+    .container {
+      max-width: 600px;
+      margin: 0 auto;
+      background: #fff;
+      padding: 0;
+      border: none;
+    }
+    .ai-header {
+      font-size: 1.5em;
+      font-weight: 700;
+      color: #1a5bb8;
+      letter-spacing: 0.02em;
+      margin: 0 0 8px 0;
+      padding: 32px 0 0 0;
+      text-align: left;
+    }
+    .ai-subheader {
+      font-size: 1.1em;
+      color: #888;
+      margin-bottom: 24px;
+      font-weight: 400;
+    }
+    .ai-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 24px;
+    }
+    .ai-table th, .ai-table td {
+      padding: 8px 10px;
+      text-align: left;
+      font-size: 1em;
+    }
+    .ai-table th {
+      color: #1a5bb8;
+      font-weight: 600;
+      background: #f0f4fa;
+      border-bottom: 2px solid #e3e8ee;
+    }
+    .ai-table td {
+      color: #222;
+      border-bottom: 1px solid #f2f2f2;
+    }
+    .ai-section-title {
+      font-size: 1.08em;
+      color: #1a5bb8;
+      font-weight: 600;
+      margin: 32px 0 8px 0;
+      letter-spacing: 0.01em;
+      border-left: 3px solid #1a5bb8;
+      padding-left: 10px;
+    }
+    .ai-info {
+      font-size: 1em;
+      color: #444;
+      margin-bottom: 18px;
+      margin-left: 13px;
+    }
+    .ai-highlight {
+      color: #d9534f;
+      font-weight: 600;
+    }
+    .ai-baggage {
+      margin-left: 13px;
+      margin-bottom: 10px;
+      font-size: 1em;
+      color: #444;
+    }
+    .ai-baggage span {
+      font-weight: 600;
+      color: #1a5bb8;
+    }
+    .ai-divider {
+      border: none;
+      border-top: 1px dashed #e3e8ee;
+      margin: 32px 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="ai-header">JOE BLOGGS</div>
+    <div class="ai-subheader">You're ready to fly</div>
+    <table class="ai-table">
+      <tr>
+        <th>Flight</th>
+        <th>From</th>
+        <th>To</th>
+        <th>Group</th>
+        <th>Seat</th>
+      </tr>
+      <tr>
+        <td>BA1435</td>
+        <td>MADRID</td>
+        <td>HEATHROW (LONDON) Terminal 5</td>
+        <td>6</td>
+        <td>19E</td>
+      </tr>
+      <tr>
+        <th>Date</th>
+        <th>Boarding At</th>
+        <th>Departure</th>
+        <th>Class</th>
+        <th>Booking Ref</th>
+      </tr>
+      <tr>
+        <td>28 February</td>
+        <td class="ai-highlight">05:25</td>
+        <td>06:05</td>
+        <td>Euro Traveller</td>
+        <td>2VX8XX</td>
+      </tr>
+      <tr>
+        <th colspan="2">Operating Airline</th>
+        <th colspan="3">Hand Baggage Only</th>
+      </tr>
+      <tr>
+        <td colspan="2">British Airways</td>
+        <td colspan="3">See ba.com for allowance</td>
+      </tr>
+    </table>
+
+    <div class="ai-section-title">Bag Drop</div>
+    <div class="ai-info">
+      Checked baggage to: Bag Drop Closes: <span class="ai-highlight">60 minutes before departure</span>.<br>
+      Location: Departures area.<br>
+      If you have bags to check in, you can print your bag tag at a check-in kiosk and take your tagged bag to a bag drop desk.
+    </div>
+
+    <div class="ai-section-title">Security</div>
+    <div class="ai-info">
+      Allow enough time to get through departures (security) so you arrive at your gate on time.
+    </div>
+
+    <div class="ai-section-title">Boarding</div>
+    <div class="ai-info">
+      Boarding at <span class="ai-highlight">05:25</span>.<br>
+      If you arrive late at the gate, your bags might be taken off the plane and you may not be allowed to board.
+    </div>
+
+    <div class="ai-divider"></div>
+
+    <div class="ai-baggage"><span>Hand baggage only:</span> Unless otherwise indicated, please go straight to departures (security).</div>
+    <div class="ai-baggage"><span>Hand baggage allowance:</span> Please see ba.com</div>
+    <div class="ai-baggage"><span>Your checked baggage allowance:</span> 2 (No bag to exceed 23kg/51lbs)</div>
+  </div>
+</body>
+</html>
